@@ -29,7 +29,7 @@ The selection process is specific to the type of data our bookstore provides. Ou
 
 ## Notification
 
-The notification process can be challenging because books are used in multiple courses, they're used multiple times by the same instructor, or multiple times by different instructors. And many instructors use multiple library eBooks in their courses. The goal is to send instructors one email that tells them about all of their books, without duplicating book information (==see an example email here)==. After running the scrips in this repository, I use microsoft's Power Automate as a mail merge tool to send the emails. While this process could be done in Python or with the command line, I haven't had time to figure that out yet. 
+The notification process can be challenging because books are used in multiple courses, they're used multiple times by the same instructor, or multiple times by different instructors. And many instructors use multiple library eBooks in their courses. The goal is to send instructors one email that tells them about all of their books, without duplicating book information ([see an example email here](https://github.com/alliaservice/cda/wiki/2.5-Notification-%E2%80%90%E2%80%90-email-template)). After running the scrips in this repository, I use microsoft's Power Automate as a mail merge tool to send the emails. While this process could be done in Python or with the command line, I haven't had time to figure that out yet. 
 
 Notification workflow: 
 
