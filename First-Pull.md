@@ -7,14 +7,15 @@
 - Booklist (list of all required books for the current term)
 - List of titles used in library eBook purchasing program in previous terms (ie titles purchased and titles with existing access).
 - NOTE: {} curly brackets indicate a variable that you must enter (usually term, which at UO is a 6 digit number) so for example `CDA/{term}_selection` would actually be `CDA/202401_selection`
-## In excel, Power Bi, python or other preferred tool
+## In excel, Power Bi, python or other preferred tool:
+I do most of these steps in Power Bi automatically, but they could easily be added to a script or performed manually.
 1. [ ] Start with booklist data. Columns should include: Term, Department, Course Number, CRN/course id, Instructor, Instructor email, Title, ISBN, Price, Publisher, Book Type (ie required, recommended, etc), Instructor Note.
 2. [ ] Select all rows (cmd A) and format as a table.
 3. [ ] Delete rows:
-	2. [ ] Publishers: remove publishers that don't license to libraries.
-	4. [ ] Book Type: required only 
-	5. [ ] remove 'No ebook allowed'
-	7. [ ] Enrollment (25 students or more)  
+    1. [ ] Publishers: remove publishers that don't license to libraries.
+    2. [ ] Book Type: required only 
+    3. [ ] remove 'No ebook allowed
+    4. [ ] Enrollment (25 students or more)  
 4. [ ] Create a directory `CDA/{term}_selection` 
 	1. Save book list as `ds_first_all_titles.xlsx` – this will be the input for `selection_first_pull.py` and an input for `selection_second_pull.py`  to remove all first pull titles. 
 
