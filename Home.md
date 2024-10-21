@@ -1,20 +1,17 @@
 Welcome to the cda wiki! Below is a table of contents for the wiki and an overview of the entire library eBook process and all of the scripts in this repository. For a summary of what you can expect the scrips in this repository to help you with, please start by reading the overview. This workflow was designed at the University of Oregon and may not translate well to other institutions and situations, but hopefully it can be a helpful starting point to others doing similar work.
 
 # Table of Contents:
-Overview of the Scripts (below)
-
-Selection (pre-purchasing booklist processing)
-* First round of booklist data (first pull)
-* Second round of booklist data (second pull)
-
-Notification 
-* Before running scripts
-* Script 1 and QC 1
-* Script 2 and QC 2
-* Mail Merge / Power Automate
-* Email Templates
-
-Reporting
+* Overview of the Scripts (below)
+* Selection (pre-purchasing booklist processing)
+    * First round of booklist data (first pull)
+    * Second round of booklist data (second pull)
+* Notification 
+    * Before running scripts
+    * Script 1 and QC 1
+    * Script 2 and QC 2
+    * Mail Merge / Power Automate
+    * Email Templates
+* Reporting
 
 
 # Overview of the scripts
