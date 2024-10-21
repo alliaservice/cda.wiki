@@ -2,15 +2,18 @@ Welcome to the cda wiki! Below is a table of contents for the wiki and an overvi
 
 # Table of Contents:
 Overview of the Scripts (below)
+
 Selection (pre-purchasing booklist processing)
 * First round of booklist data (first pull)
 * Second round of booklist data (second pull)
+
 Notification 
 * Before running scripts
 * Script 1 and QC 1
 * Script 2 and QC 2
 * Mail Merge / Power Automate
 * Email Templates
+
 Reporting
 
 
