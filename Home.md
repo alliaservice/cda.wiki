@@ -3,15 +3,15 @@ Welcome to the cda wiki! Below is a table of contents for the wiki and an overvi
 # Table of Contents:
 * Overview of the Scripts (below)
 * Selection (pre-purchasing booklist processing)
-    * First round of booklist data (first pull)
-    * Second round of booklist data (second pull)
+    * [First round of booklist data (first pull)](https://github.com/alliaservice/cda/wiki/1.1-Selection-%E2%80%90%E2%80%90--First-Pull)
+    * [Second round of booklist data (second pull)](https://github.com/alliaservice/cda/wiki/1.2-Selection-%E2%80%90%E2%80%90-Second-Pull)
 * Notification 
-    * Before running scripts
-    * Script 1 and QC 1
-    * Script 2 and QC 2
-    * Mail Merge / Power Automate
-    * Email Templates
-* Reporting
+    * [2. 1 Before running scripts](https://github.com/alliaservice/cda/wiki/2.1-Notification-%E2%80%90%E2%80%90-Before-Scripts)
+    * [2. 2 Script 1 and QC 1](https://github.com/alliaservice/cda/wiki/2.2-Notification-%E2%80%90%E2%80%90-script-1-and-QC-1)
+    * [2.3 Script 2 and QC 2](https://github.com/alliaservice/cda/wiki/2.3-Notification-%E2%80%90%E2%80%90-script-2)
+    * [2.4 Mail Merge / Power Automate](https://github.com/alliaservice/cda/wiki/2.4-Notification-%E2%80%90%E2%80%90-Mail-Merge-and-Power-Automate)
+    * [2.5 Email Templates](https://github.com/alliaservice/cda/wiki/2.5-Notification-%E2%80%90%E2%80%90-email-template)
+* [Reporting](https://github.com/alliaservice/cda/wiki/3.-Reporting)
 
 
 # Overview of the scripts
